@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: ss
-  server: 168.222.66.18
+  server: 168.222.66.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -65,17 +65,6 @@ proxies:
       Host: SwagMeli
 - name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
   type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
-  type: vmess
   server: TR.SwagVip.sbs
   port: 11652
   uuid: a98a1e56-1e67-41a8-854d-1fab53760019
@@ -89,6 +78,13 @@ proxies:
     path: SwagMeli
     headers:
       Host: SwagMeli
+- name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  type: ss
+  server: 168.222.66.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
