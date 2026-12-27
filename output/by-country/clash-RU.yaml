@@ -29,18 +29,18 @@ proxies:
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   type: vless
-  server: 91.215.42.128
+  server: 185.178.208.167
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
+  servername: trx.tools
   network: ws
   ws-opts:
-    path: /session-ws
+    path: /api/v2/partner-ddg/
     headers:
-      Host: cdn.dobrotogether.fun
+      Host: s677777.autokupol.ru
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   type: ss
   server: 136.176.124.9
